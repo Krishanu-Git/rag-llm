@@ -1,0 +1,18 @@
+[project]
+name = "rag-llm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "faiss-cpu>=1.13.0",
+    "langchain>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.1.0",
+    "langchain-groq>=1.1.0",
+    "pgvector>=0.4.1",
+    "pymupdf>=1.26.6",
+    "pypdf>=6.4.0",
+    "sentence-transformers>=5.1.2",
+]
